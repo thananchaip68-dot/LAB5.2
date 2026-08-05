@@ -3,8 +3,8 @@ package com.example.lab3;
 public class CheckListNote extends Note {
     private String item;
 
-    public CheckListNote(String title, String createdDate, String item) {
-        super(title, createdDate);
+    public CheckListNote(String User, String createdDate, String item) {
+        super(User, createdDate);
         this.item = item;
     }
 

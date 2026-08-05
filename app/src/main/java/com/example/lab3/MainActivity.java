@@ -25,8 +25,10 @@ Button ClickIm,Add;
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+
        // Note myTextNote = new TextNote ("Shopping List", "2026-07-20", "Buy milk, eggs, and bread.");
-        Note myChecklist = new CheckListNote("Project Tasks", "2026-07-20", "1. Code OOP  2. Design UI");
+        Note myChecklist = new CheckListNote("Project thananchai", "2026-07-20", "1. Code OOP  2. Design UI");
 
        // myTextNote.getSummary();
         myChecklist.getSummary();
@@ -52,5 +54,21 @@ Add.setOnClickListener(new View.OnClickListener() {
         startActivity(Add);
     }
 });
+// Note
+       // Nots noteA = new Nots();
+      //noteA.setTitle("Homework");
+     // noteA.setContent("6812247042");
+      //noteA.setCreatedDate("06/07/2569");
+     // noteA.getSummary();
+
+        // User
+      //User user1 = new User();
+      //user1.setUsername("thananchai.p68@psru.ac.th");
+     // user1.setPassword("123456");
+      //user1.setUserId(68042);
+
+      //user1.displayInfo();;
+
+
     }
 }
